@@ -1,7 +1,8 @@
 # AuthVault: React Authentication System
 
-###  Registration example
-![Register](Screenshot 2026-12-12 102137.png)
+## Registration example
+
+![Register](./registration.png)
 
 A complete authentication system built with React. Users can register, log in, view a protected profile dashboard, and log out. Data is stored in a fake backend using JSON Server.
 
