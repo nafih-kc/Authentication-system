@@ -1,9 +1,5 @@
 # AuthVault: React Authentication System
 
-## Registration example
-
-![Registration](registration.png)
-
 A complete authentication system built with React. Users can register, log in, view a protected profile dashboard, and log out. Data is stored in a fake backend using JSON Server.
 
 ## Features
@@ -60,10 +56,10 @@ src/
 
 ## How Authentication Works
 
-1. **Login:** the user's `id` is saved in localStorage.
-2. **Protected pages:** the app checks that a user `id` exists in localStorage.
+1. **Login:** the user's `id` is saved in local storage when "Remember me" is selected, or in session storage otherwise.
+2. **Protected pages:** the app checks for a saved user `id` in either storage.
 3. **Refresh:** the app reads the saved `id` and fetches the profile again.
-4. **Logout:** the `id` is removed from localStorage and the user returns to login.
+4. **Logout:** the `id` is removed from both storages and the user returns to login.
 
 ## Validation Rules
 
@@ -81,35 +77,35 @@ src/
 
 ## API Endpoints
 
-| Method | Endpoint                | Purpose                   |
-| ------ | ----------------------- | ------------------------- |
-| POST   | `/users`                | Register a new user       |
-| GET    | `/users?email=<email>`  | Login (find user by email)|
-| GET    | `/users/:id`            | Get user profile          |
-| GET    | `/users?username=<name>`| Check duplicate username  |
+| Method | Endpoint                 | Purpose                    |
+| ------ | ------------------------ | -------------------------- |
+| POST   | `/users`                 | Register a new user        |
+| GET    | `/users?email=<email>`   | Login (find user by email) |
+| GET    | `/users/:id`             | Get user profile           |
+| GET    | `/users?username=<name>` | Check duplicate username   |
 
 ## Getting Started
 
 ### 1. Clone the project
 
-```
-git clone <your-repository-url>
+```sh
+git clone https://github.com/nafih-kc/Authentication-system.git
 cd Authentication-system
 ```
 
 ### 2. Install packages
 
-```
+```sh
 npm install
 ```
 
 ### 3. Run the project
 
-```
+```sh
 npm run dev
 ```
 
-This starts the React app and the JSON Server together. If your `package.json` has them as separate scripts, run each one in its own terminal.
+This starts the React app and JSON Server together.
 
 - App: http://localhost:5173
 - API: http://localhost:3001
